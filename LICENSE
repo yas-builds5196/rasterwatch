@@ -1,0 +1,44 @@
+Rasterwatch License (closed source)
+
+Copyright (c) 2026 yas-builds5196. All rights reserved.
+
+In these terms "the Software" means Rasterwatch: its programs, source code,
+documentation, data and artwork, except the third-party parts named in section 4.
+
+1. What you may do
+   You may download, install and use unchanged copies of the released program
+   that the copyright holder has published, free of charge. You may share the
+   reports, pictures and log files that the program makes for you.
+
+2. What you may not do without written permission
+   a) copy, publish, sell, rent, sublicense or otherwise pass on the Software
+      or any part of it;
+   b) change the Software, or make other works from it;
+   c) use the source code for anything. Being able to see it gives no right
+      to use it;
+   d) reverse engineer, decompile or disassemble the program;
+   e) remove copyright or licence notices.
+   Rights that the law gives you and that a licence cannot take away stay
+   yours.
+
+3. Ownership
+   The Software is licensed, not sold. Every right that is not named in
+   section 1 stays with the copyright holder. These rights end when you break
+   these terms.
+
+4. Third-party parts
+   The program contains parts that belong to others. They stay under their own
+   licences, which are listed in THIRD-PARTY-NOTICES.md, and nothing here
+   limits the rights that those licences give you. Some are Microsoft
+   components (Windows App SDK, .NET and Windows SDK files). By using the
+   program you also accept Microsoft's terms for those files. You may use them
+   only as part of the program and only on Windows, and you may not work around
+   their technical limits, reverse engineer them where the law allows this
+   restriction, or remove their notices.
+
+5. No warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE AND NONINFRINGEMENT. AS FAR AS THE LAW ALLOWS, THE
+   COPYRIGHT HOLDER AND THE SUPPLIERS OF THIRD-PARTY PARTS ARE NOT LIABLE FOR
+   ANY DAMAGE THAT COMES FROM THE SOFTWARE OR ITS USE.

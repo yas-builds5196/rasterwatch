@@ -1,0 +1,14 @@
+name: I have an idea
+description: Something you would like Rasterwatch to do.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to see?
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would it help you with?
