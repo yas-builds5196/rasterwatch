@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/status-early%20version-orange" alt="Early version">
 </p>
 
-<h3 align="center"><a href="../../releases">⬇ Download</a> · <a href="#start">Start</a> · <a href="#help-with-your-graphics-card">Help with your card</a> · <a href="../../issues/new/choose">Report a problem</a></h3>
+<h3 align="center"><a href="../../releases/latest">⬇ Download</a> · <a href="#start">Start</a> · <a href="#help-with-your-graphics-card">Help with your card</a> · <a href="../../issues/new/choose">Report a problem</a></h3>
 
 <p align="center"><img src="images/performance.png" width="720" alt="The Performance page with a graph for each part of the graphics card"></p>
 
@@ -34,8 +34,11 @@ If your driver does not report a value, Rasterwatch says "Not reported". It neve
 
 ## Start
 
-1. Download the ZIP from [Releases](../../releases) and unpack the whole folder.
-2. Open `Rasterwatch.exe`. There is nothing to install.
+1. **Download** `Rasterwatch-…-win-x64.zip` from the [latest release](../../releases/latest). The "Source code" files there are not the app.
+2. **Extract it:** right-click the ZIP, choose *Extract All…*, then *Extract*.
+3. **Open the app:** in the extracted folder, double-click **`Rasterwatch.exe`**. It has the chip icon, and Windows may show it as just *Rasterwatch*.
+
+There is nothing to install. Keep all files of the folder together.
 
 **"Windows protected your PC"?** The app is not signed yet, so Windows warns about it. Compare the checksum on the release page first. If it matches, choose *More info*, then *Run anyway*:
 
